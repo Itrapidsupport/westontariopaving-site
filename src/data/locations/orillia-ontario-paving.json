@@ -23,7 +23,8 @@
         "West Ontario Paving serves Orillia and the surrounding area with the same crew and the same standard on every job. We complete residential driveway installations and rebuilds, interlock driveways and patios, commercial parking lot work throughout the Highway 11 and 12 corridor, and paving repairs for properties that need more than a patch.",
         "As a family-owned company since 1994, we do not subcontract. When you call West Ontario Paving, the crew that shows up is the crew that was quoted."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Orillia and Simcoe County"
     },
     {
       "heading": "Why Orillia property owners call us",
@@ -44,7 +45,8 @@
         "Orillia's position between two large lakes creates a local climate that is harder on pavement than its latitude alone would suggest. Lake-effect moisture from Lake Simcoe increases the frequency and severity of freeze-thaw cycling through the winter months. Pavement that was not built on a properly compacted and adequately deep base absorbs that moisture, heaves with every freeze, and begins showing stress cracks well before its expected service life.",
         "West Ontario Paving assesses base and drainage conditions on every Orillia job before quoting and sets the depth to match what the site actually requires. The Highway 11 and 12 corridor handles significant commercial vehicle traffic. We use commercial-grade asphalt and base specifications on every Orillia commercial job regardless of size."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Local Knowledge"
     },
     {
       "heading": "Paving Services Available in Orillia",
@@ -55,7 +57,8 @@
         "Paving Repairs: Crack filling, pothole patching, and resurfacing for Orillia properties, with a clear assessment of whether repair or full rebuild is the right call.",
         "Interlocking Stone: Driveways, patios, walkways, and retaining walls for Orillia homes and waterfront properties using premium interlock products suited to Ontario winters.",
         "Concrete Paving: Concrete driveways, pads, curbs, and commercial applications throughout Orillia where long-term durability is the priority."
-      ]
+      ],
+      "eyebrow": "What We Do"
     },
     {
       "heading": "What Makes the Difference on a Paving Job",
@@ -66,7 +69,8 @@
         "Commercial-grade materials on every job: We use the same asphalt mix on residential driveways that we use on commercial lots. Ontario winters do not distinguish between the two.",
         "Experienced crews, not subcontractors: West Ontario Paving crews do the work on every Orillia job. We do not hand your project off to whoever is available that week.",
         "Written quotes, no surprises: You get a clear written quote before any work starts. The price we quote is the price you pay."
-      ]
+      ],
+      "eyebrow": "Why West Ontario Paving"
     },
     {
       "heading": "From First Call to Finished Driveway",
@@ -75,7 +79,8 @@
         "Step One: Call or request a quote: Tell us about your Orillia property and project. Takes five minutes.",
         "Step Two: On-site consultation: We visit the property, assess the site, and give you a written quote at no charge.",
         "Step Three: Scheduled start date: We confirm a date, show up on time, and complete the work to spec."
-      ]
+      ],
+      "eyebrow": "How It Works"
     },
     {
       "heading": "Areas Served Near Orillia",
@@ -93,7 +98,8 @@
         "Oro-Medonte",
         "Severn",
         "Midland"
-      ]
+      ],
+      "eyebrow": "Service Area"
     }
   ],
   "faqs": [
@@ -154,5 +160,11 @@
       "text": "Serving Gravenhurst and the Muskoka region with asphalt, interlock, and repairs.",
       "cta": "View Gravenhurst paving services →"
     }
-  ]
+  ],
+  "faqHeading": "Paving Questions for Orillia Property Owners",
+  "faqEyebrow": "FAQ",
+  "relatedHeading": "Related Pages",
+  "relatedEyebrow": "Explore More",
+  "ctaHeading": "Serving Orillia and Simcoe County|Get Your Free Quote",
+  "heroEyebrow": "Serving Orillia and Simcoe County"
 }

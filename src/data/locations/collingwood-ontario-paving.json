@@ -21,7 +21,8 @@
       "paragraphs": [
         "Collingwood has grown into one of the most active communities in Grey-Simcoe, and the paving demand reflects that. The commercial corridor along Hurontario Street and Highway 26 sees heavy year-round traffic. Established residential neighbourhoods in the older parts of town have driveways that are well past their service life. And a steady influx of new development on the town's edges is creating demand for new paving work from the ground up. West Ontario Paving handles both sides of that market. On the commercial side, we pave and resurface parking lots, loading areas, and business entrances throughout the Collingwood area, working around operating schedules to keep disruption minimal. On the residential side, we install new driveways, repair cracked and heaving surfaces, and lay interlocking stone for homeowners who want something that stands up to a full Georgian Bay winter. Collingwood also draws a significant number of seasonal and recreational property owners from the GTA. If you own a property near the Blue Mountains or along the Georgian Bay waterfront and want the driveway sorted before the season starts, we can work with your schedule and provide a free quote on your timeline."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Collingwood and Southern Georgian Bay"
     },
     {
       "heading": "Why Collingwood property owners call us",
@@ -40,7 +41,9 @@
       "paragraphs": [
         "Collingwood sits at the base of the Niagara Escarpment on the southern shore of Georgian Bay, and the local climate is more demanding on pavement than most people expect. Georgian Bay lake-effect snow is heavier and more persistent than what falls further south, and the freeze-thaw cycling that comes with proximity to the bay accelerates surface deterioration on any pavement that was not built on a properly prepared base. We assess soil conditions on every Collingwood job before quoting, and the base preparation plan reflects what the site actually needs. The paving season in this part of Ontario runs roughly from May through October. Property owners who want work done in a specific window need to book ahead. Commercial properties along the Hurontario corridor face the additional challenge of heavy vehicle traffic combined with freeze-thaw stress. We use commercial-grade asphalt mixes and base depths on every Collingwood commercial job regardless of size."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Local Knowledge",
+      "subheading": "Georgian Bay winters and what they do to pavement"
     },
     {
       "heading": "Paving Services Available in Collingwood",
@@ -51,7 +54,8 @@
         "Paving Repairs — Crack filling, pothole patching, and resurfacing on residential and commercial properties throughout Collingwood and southern Georgian Bay.",
         "Interlocking Stone — Driveways, patios, walkways, and retaining walls using premium interlock products suited to Georgian Bay winters.",
         "Concrete Paving — Concrete driveways, pads, curbs, and commercial applications where long-term durability is the priority in Collingwood."
-      ]
+      ],
+      "eyebrow": "What We Do"
     },
     {
       "heading": "What Makes the Difference on a Paving Job",
@@ -62,7 +66,8 @@
         "Flexible scheduling for seasonal owners — If you are coming up from the GTA to deal with the property, we can work with your visit window and provide a same-day written quote.",
         "No subcontracting — West Ontario Paving crews do the work. The people who quote the job are the same people who show up on site.",
         "Written quotes, no surprises — You get a clear written quote before any work starts. The price we quote is the price you pay."
-      ]
+      ],
+      "eyebrow": "Why West Ontario Paving"
     },
     {
       "heading": "From First Call to Finished Driveway",
@@ -71,7 +76,8 @@
         "Step One: Call or request a quote — Tell us about your Collingwood property and project. Takes five minutes.",
         "Step Two: On-site consultation — We visit the property, assess the site, and give you a written quote at no charge.",
         "Step Three: Scheduled start date — We confirm a date, show up on time, and complete the work to spec."
-      ]
+      ],
+      "eyebrow": "How It Works"
     },
     {
       "heading": "Areas Served Near Collingwood",
@@ -89,7 +95,8 @@
         "Barrie",
         "Oro-Medonte",
         "Elmvale"
-      ]
+      ],
+      "eyebrow": "Service Area"
     }
   ],
   "faqs": [
@@ -146,5 +153,11 @@
       "text": "Serving Barrie and Simcoe County with asphalt, concrete, interlock, and repairs.",
       "cta": "View Barrie paving services →"
     }
-  ]
+  ],
+  "faqHeading": "Paving Questions for Collingwood Property Owners",
+  "faqEyebrow": "FAQ",
+  "relatedHeading": "Related Pages",
+  "relatedEyebrow": "Explore More",
+  "ctaHeading": "Serving Collingwood and Southern Georgian Bay|Get Your Free Quote",
+  "heroEyebrow": "Serving Collingwood and Southern Georgian Bay"
 }

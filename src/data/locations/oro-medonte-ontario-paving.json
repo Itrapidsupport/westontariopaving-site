@@ -23,7 +23,8 @@
         "West Ontario Paving has worked on laneways stretching several hundred metres across open fields, driveways carved into hillside lots near Horseshoe Valley, and rural commercial surfaces that need to hold up under agricultural equipment and heavy delivery vehicles. We know the difference between a job that just needs a proper driveway and one that needs serious site preparation before any asphalt goes down.",
         "As a family-owned company since 1994, we send the same experienced crews to Oro-Medonte that we send to every other job. No subcontracting. When you call West Ontario Paving, that is who arrives on site."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Oro-Medonte Township"
     },
     {
       "heading": "Why Oro-Medonte property owners call us:",
@@ -43,7 +44,9 @@
         "Oro-Medonte's geography creates paving challenges you do not find in urban or suburban settings. The township sits across a range of elevations, from flat lakeside terrain near Shanty Bay to the steeper grades around Horseshoe Valley and Mount St. Louis. Soil conditions shift accordingly: sandy lakeside soils that drain quickly but offer little structural support, and heavier clay and loam further inland that hold moisture and expand with frost.",
         "Our crews carry out a full site assessment on every Oro-Medonte job and plan the drainage solution before any excavation starts. The paving season in this part of Ontario runs roughly from May through October. Property owners who want work done in a specific window need to book ahead. The paving season runs roughly from May through October. Property owners who want work done in a specific window need to book ahead."
       ],
-      "bullets": []
+      "bullets": [],
+      "title": "Paving in Oro-Medonte: What Rural Properties Demand",
+      "eyebrow": "Local Knowledge"
     },
     {
       "heading": "Paving Services Available in Oro-Medonte",
@@ -54,7 +57,8 @@
         "Paving Repairs: Crack filling, pothole patching, and resurfacing to extend the life of existing asphalt on Oro-Medonte properties.",
         "Interlocking Stone: Driveways, patios, walkways, and retaining walls using premium interlock products, including estate and acreage properties.",
         "Concrete Paving: Concrete driveways, pads, and aprons for properties where long-term durability and low maintenance are the priority."
-      ]
+      ],
+      "eyebrow": "What We Do"
     },
     {
       "heading": "What Makes the Difference on a Paving Job",
@@ -65,7 +69,8 @@
         "Commercial-grade materials: We use the same asphalt mix and base materials on rural driveways that we use on commercial jobs. Ontario winters do not distinguish between the two.",
         "Written quotes, no surprises: You get a clear, written quote before any work starts. The price we quote is the price you pay.",
         "Seasonal scheduling: We maintain a crew schedule for Oro-Medonte throughout the paving season. Book early to secure your preferred window."
-      ]
+      ],
+      "eyebrow": "Why West Ontario Paving"
     },
     {
       "heading": "From First Call to Finished Driveway",
@@ -74,7 +79,8 @@
         "Step One: Call or request a quote: Tell us about your Oro-Medonte property and project. Takes five minutes.",
         "Step Two: On-site consultation: We visit the property, assess the site, and give you a written quote at no charge.",
         "Step Three: Scheduled start date: We confirm a date, show up on time, and complete the work to spec."
-      ]
+      ],
+      "eyebrow": "How It Works"
     },
     {
       "heading": "Areas Served Near Oro-Medonte",
@@ -92,7 +98,8 @@
         "Orillia",
         "Midland",
         "Coldwater"
-      ]
+      ],
+      "eyebrow": "Service Area"
     }
   ],
   "faqs": [
@@ -153,5 +160,11 @@
       "text": "Serving Gravenhurst and the Muskoka region with asphalt, interlock, and repairs.",
       "cta": "View Gravenhurst paving services →"
     }
-  ]
+  ],
+  "faqHeading": "Paving Questions for Oro-Medonte Property Owners",
+  "faqEyebrow": "FAQ",
+  "relatedHeading": "Related Pages",
+  "relatedEyebrow": "Explore More",
+  "ctaHeading": "Serving Oro-Medonte Township|Get Your Free Quote",
+  "heroEyebrow": "Serving Oro-Medonte Township"
 }

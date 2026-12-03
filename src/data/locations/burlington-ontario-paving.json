@@ -23,7 +23,8 @@
         "West Ontario Paving works across all of it. On the residential side, we install new driveways, complete full rebuilds on failing surfaces, and lay premium interlocking stone for Burlington homeowners who want a driveway that matches the quality of the surrounding neighbourhood. On the commercial side, we pave and resurface parking lots and access roads for businesses along the QEW corridor and throughout the city's commercial areas.",
         "As a family-owned company since 1994, we bring the same crew and the same standard to every Burlington job. No subcontracting. The people who quote your project are the ones who complete it."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Burlington and Halton Region"
     },
     {
       "heading": "Why Burlington property owners call us:",
@@ -43,7 +44,9 @@
         "Burlington's soil conditions vary considerably across the city. Properties along the lakeshore and in the older south-end neighbourhoods tend to sit on heavier clay soils that retain moisture and expand with frost, the same conditions that undermine pavement from below if the base was not built deep enough. Properties on the escarpment and in the newer north-end developments have better-draining soils but sit on grades that require careful drainage planning during installation.",
         "West Ontario Paving assesses soil and drainage conditions on every Brampton job before quoting. The paving season in this part of Ontario runs roughly from May through October. Property owners who want work done in a specific window need to book ahead. The QEW corridor and industrial areas around Plains Road and Fairview Street handle significant heavy vehicle traffic. We use commercial-grade asphalt and base specifications on every Burlington commercial job regardless of size."
       ],
-      "bullets": []
+      "bullets": [],
+      "title": "Paving in Burlington: What the City's Geography and Age Demand",
+      "eyebrow": "Local Knowledge"
     },
     {
       "heading": "Paving Services Available in Burlington",
@@ -54,7 +57,8 @@
         "Paving Repairs: Crack filling, pothole patching, and resurfacing for Burlington driveways, with honest assessment of whether a repair or full rebuild is the right call.",
         "Interlocking Stone: Premium interlock driveways, patios, walkways, and retaining walls for Burlington homes, designed to complement the city's established neighbourhood character.",
         "Concrete Paving: Concrete driveways, pads, steps, curbs, and commercial applications throughout Burlington where long-term durability and appearance both matter."
-      ]
+      ],
+      "eyebrow": "What We Do"
     },
     {
       "heading": "What Makes the Difference on a Paving Job",
@@ -65,7 +69,8 @@
         "Commercial-grade materials on every job: We use the same asphalt mix on residential driveways that we use on commercial lots. Ontario winters do not distinguish between the two.",
         "Experienced crews, not subcontractors: West Ontario Paving crews do the work on every Burlington job. We do not hand your project off to whoever is available that week.",
         "Written quotes, no surprises: You get a clear written quote before any work starts. The price we quote is the price you pay."
-      ]
+      ],
+      "eyebrow": "Why West Ontario Paving"
     },
     {
       "heading": "From First Call to Finished Driveway",
@@ -74,7 +79,8 @@
         "Step One: Call or request a quote: Tell us about your Burlington property and project. Takes five minutes.",
         "Step Two: On-site consultation: We visit the property, assess the site, and give you a written quote at no charge.",
         "Step Three: Scheduled start date: We confirm a date, show up on time, and complete the work to spec."
-      ]
+      ],
+      "eyebrow": "How It Works"
     },
     {
       "heading": "Areas Served Near Burlington",
@@ -92,7 +98,8 @@
         "Stoney Creek",
         "Hamilton",
         "Milton"
-      ]
+      ],
+      "eyebrow": "Service Area"
     }
   ],
   "faqs": [
@@ -153,5 +160,11 @@
       "text": "Serving Mississauga and Peel Region with asphalt, concrete, interlock, and repairs.",
       "cta": "View Mississauga paving services →"
     }
-  ]
+  ],
+  "faqHeading": "Paving Questions for Burlington Property Owners",
+  "faqEyebrow": "FAQ",
+  "relatedHeading": "Related Pages",
+  "relatedEyebrow": "Explore More",
+  "ctaHeading": "Serving Burlington and Halton Region|Get Your Free Quote",
+  "heroEyebrow": "Serving Burlington and Halton Region"
 }

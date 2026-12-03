@@ -21,7 +21,8 @@
       "paragraphs": [
         "Brampton is one of the largest and fastest-growing cities in Canada, and the paving demand that comes with that growth is significant. New residential subdivisions are going up across the north end. Established neighbourhoods in the south and east have driveways that have seen 20 or 30 winters and are well past their service life. And the commercial and industrial corridors along Queen Street, Steeles, and the 410 and 407 interchanges generate steady demand for parking lot and access road work. West Ontario Paving works across all of that. On the residential side, we install new driveways, repair failing surfaces, and lay interlocking stone for homeowners across Brampton's many communities. On the commercial side, we pave and resurface parking lots, loading areas, and industrial access roads for businesses throughout the city, working around operating schedules to keep disruption to a minimum. As a family-owned company since 1994, we bring the same crew and the same standard to every job in Brampton. The people who quote your job are the people who show up on site."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Brampton and Peel Region"
     },
     {
       "heading": "Why Brampton property owners call us",
@@ -40,7 +41,9 @@
       "paragraphs": [
         "Brampton sits on the Peel Plain, a landscape dominated by clay and clay-loam soils that retain moisture, expand when frozen, and contract in dry summers. That soil movement puts stress on pavement from below, and it is why base preparation is not a step that can be rushed. New subdivisions that go into the ground on a tight builder schedule sometimes end up with insufficient base depth, and homeowners see the results within a few seasons as the driveway begins to crack and heave. West Ontario Paving assesses soil and drainage conditions on every Brampton job before quoting. The paving season in this part of Ontario runs roughly from May through October. Property owners who want work done in a specific window need to book ahead. Brampton's logistics corridors along the 410 and 407 put pavement under sustained heavy-vehicle stress. We use commercial-grade asphalt and base specifications on every commercial job regardless of size."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Local Knowledge",
+      "subheading": "New construction, ageing stock, and clay soils that move with every season"
     },
     {
       "heading": "Paving Services Available in Brampton",
@@ -51,7 +54,8 @@
         "Paving Repairs — Crack filling, pothole patching, and full resurfacing for Brampton driveways and commercial surfaces stressed by clay soil movement.",
         "Interlocking Stone — Driveways, patios, walkways, and retaining walls for Brampton homes and commercial properties using premium interlock products.",
         "Concrete Paving — Concrete driveways, pads, curbs, and commercial applications throughout Brampton where long-term durability is the priority."
-      ]
+      ],
+      "eyebrow": "What We Do"
     },
     {
       "heading": "What Makes the Difference on a Paving Job",
@@ -62,7 +66,8 @@
         "Commercial-grade materials on every job — We use the same asphalt mix on residential driveways that we use on commercial lots. Ontario winters do not distinguish between the two.",
         "Experienced crews, not subcontractors — West Ontario Paving crews do the work on every Brampton job. We do not hand your project off to whoever is available that week.",
         "Written quotes, no surprises — You get a clear written quote before any work starts. The price we quote is the price you pay."
-      ]
+      ],
+      "eyebrow": "Why West Ontario Paving"
     },
     {
       "heading": "From First Call to Finished Driveway",
@@ -71,7 +76,8 @@
         "Step One: Call or request a quote — Tell us about your Brampton property and project. Takes five minutes.",
         "Step Two: On-site consultation — We visit the property, assess the site, and give you a written quote at no charge.",
         "Step Three: Scheduled start date — We confirm a date, show up on time, and complete the work to spec."
-      ]
+      ],
+      "eyebrow": "How It Works"
     },
     {
       "heading": "Areas Served Near Brampton",
@@ -89,7 +95,8 @@
         "Oakville",
         "Milton",
         "Vaughan"
-      ]
+      ],
+      "eyebrow": "Service Area"
     }
   ],
   "faqs": [
@@ -146,5 +153,11 @@
       "text": "Serving Etobicoke and west Toronto with asphalt, concrete, interlock, and repairs.",
       "cta": "View Etobicoke paving services →"
     }
-  ]
+  ],
+  "faqHeading": "Paving Questions for Brampton Property Owners",
+  "faqEyebrow": "FAQ",
+  "relatedHeading": "Related Pages",
+  "relatedEyebrow": "Explore More",
+  "ctaHeading": "Serving Brampton and Peel Region|Get Your Free Quote",
+  "heroEyebrow": "Serving Brampton and Peel Region"
 }

@@ -23,7 +23,8 @@
         "Barrie properties come with their own set of demands. New subdivisions in the south end need proper base work from the start. Commercial lots on Bayfield and Dunlop see heavy year-round traffic. Established neighbourhoods in the east and west ends have ageing asphalt that needs more than a quick patch. We have handled all of it, and we know what works in this part of Ontario.",
         "As a family-owned company, we send the same experienced crews to Barrie that we send anywhere else. No subcontracting the job out to whoever is available. When you book with West Ontario Paving, that is who shows up."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Barrie and Simcoe County"
     },
     {
       "heading": "Why Barrie property owners call us:",
@@ -43,7 +44,9 @@
         "Barrie sits on the western shore of Lake Simcoe, in a climate zone with significant freeze-thaw cycling from November through March. The lake effect adds moisture, which accelerates the freeze-thaw damage cycle beneath poorly prepared pavement. A correctly graded and compacted sub-base is not a detail: it is the foundation everything else depends on.",
         "Our crews assess drainage and soil conditions on every Barrie job before a single load of stone goes down. The paving season in this part of Ontario runs roughly from May through October. Property owners who want work done in a specific window need to book ahead. We set the base depth to match what that site actually requires, not a standard spec."
       ],
-      "bullets": []
+      "bullets": [],
+      "title": "Paving in Barrie: What the Climate and Growth Demands",
+      "eyebrow": "Local Knowledge"
     },
     {
       "heading": "Paving Services Available in Barrie",
@@ -54,7 +57,8 @@
         "Paving Repairs: Crack filling, pothole patching, and resurfacing on residential and commercial properties throughout Barrie and Simcoe County.",
         "Interlocking Stone: Driveways, patios, walkways, and retaining walls using premium interlock products suited to Barrie's freeze-thaw conditions.",
         "Concrete Paving: Concrete driveways, pads, curbs, and commercial applications for Barrie properties where long-term durability is the priority."
-      ]
+      ],
+      "eyebrow": "What We Do"
     },
     {
       "heading": "What Makes the Difference on a Paving Job",
@@ -65,7 +69,8 @@
         "Experienced crews, not subcontractors: West Ontario Paving crews have been doing this work for years. We do not hand your Barrie job off to whoever is available that week.",
         "Written quotes, no surprises: You get a clear, written quote before any work starts. The price we quote is the price you pay.",
         "Scheduling you can count on: We show up when we say we will and finish on schedule. For commercial clients, minimising downtime matters as much as the finished surface."
-      ]
+      ],
+      "eyebrow": "Why West Ontario Paving"
     },
     {
       "heading": "From First Call to Finished Driveway",
@@ -74,7 +79,8 @@
         "Step One: Call or request a quote: Tell us about your Barrie project. Takes five minutes.",
         "Step Two: On-site consultation: We visit the property, assess the site, and give you a written quote at no charge.",
         "Step Three: Scheduled start date: We confirm a date, show up on time, and complete the work to spec."
-      ]
+      ],
+      "eyebrow": "How It Works"
     },
     {
       "heading": "Areas Served Near Barrie",
@@ -92,7 +98,8 @@
         "Collingwood",
         "Gravenhurst",
         "Oro-Medonte"
-      ]
+      ],
+      "eyebrow": "Service Area"
     }
   ],
   "faqs": [
@@ -153,5 +160,11 @@
       "text": "Rural driveways, laneways, and interlock throughout Oro-Medonte Township.",
       "cta": "View Oro-Medonte paving services →"
     }
-  ]
+  ],
+  "faqHeading": "Paving Questions for Barrie Property Owners",
+  "faqEyebrow": "FAQ",
+  "relatedHeading": "Related Pages",
+  "relatedEyebrow": "Explore More",
+  "ctaHeading": "Serving Barrie and Simcoe County|Get Your Free Quote",
+  "heroEyebrow": "Serving Barrie and Simcoe County"
 }

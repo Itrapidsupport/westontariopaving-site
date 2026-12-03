@@ -23,7 +23,8 @@
         "Gravenhurst properties come with their own set of considerations. Long laneways leading to waterfront lots. Steep grades cut through Canadian Shield terrain. Older asphalt that has taken 20 or 30 winters and needs more than a patch job. We have handled all of it, and we know what works in this part of Ontario.",
         "As a family-owned company, we send the same experienced crews to Gravenhurst that we send anywhere else. No subcontracting the job out to whoever is available. When you book with West Ontario Paving, that is who shows up."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Gravenhurst and Muskoka"
     },
     {
       "heading": "Why Gravenhurst property owners call us:",
@@ -43,7 +44,9 @@
         "Gravenhurst sits in a climate zone that sees significant freeze-thaw cycling from late October through early April. That repeated movement stresses pavement from below, and it is why a properly prepared sub-base is not optional: it is the difference between a driveway that lasts 25 years and one that starts cracking in five.",
         "Our crews assess conditions on-site before any work begins, and we adjust the base depth and drainage approach accordingly. The paving season in this part of Ontario runs roughly from May through October. Property owners who want work done in a specific window need to book ahead. That site-specific preparation is something we have built into every Gravenhurst job we do."
       ],
-      "bullets": []
+      "bullets": [],
+      "title": "Paving in Muskoka: What the Climate Demands",
+      "eyebrow": "Local Knowledge"
     },
     {
       "heading": "Paving Services Available in Gravenhurst",
@@ -54,7 +57,8 @@
         "Paving Repairs: Crack filling, pothole patching, and resurfacing to extend the life of existing asphalt on Gravenhurst and Muskoka properties.",
         "Interlocking Stone: Driveways, patios, walkways, and retaining walls using premium interlock products suited to Muskoka's freeze-thaw conditions.",
         "Concrete Paving: Concrete driveways, pads, and aprons for Gravenhurst properties where long-term durability and low maintenance are the priority."
-      ]
+      ],
+      "eyebrow": "What We Do"
     },
     {
       "heading": "What Makes the Difference on a Paving Job",
@@ -65,7 +69,8 @@
         "Experienced crews, not subcontractors: West Ontario Paving crews have been doing this work for years. We do not hand your Gravenhurst job off to whoever is available that week.",
         "Written quotes, no surprises: You get a clear, written quote before any work starts. The price we quote is the price you pay.",
         "Scheduling you can count on: We show up when we say we will. For cottage owners working within a narrow seasonal window, that matters as much as the finished product."
-      ]
+      ],
+      "eyebrow": "Why West Ontario Paving"
     },
     {
       "heading": "From First Call to Finished Driveway",
@@ -74,7 +79,8 @@
         "Step One: Call or request a quote: Tell us about your Gravenhurst project. Takes five minutes.",
         "Step Two: On-site consultation: We visit the property, assess the site, and give you a written quote at no charge.",
         "Step Three: Scheduled start date: We confirm a date, show up on time, and complete the work to spec."
-      ]
+      ],
+      "eyebrow": "How It Works"
     },
     {
       "heading": "Areas Served Near Gravenhurst",
@@ -92,7 +98,8 @@
         "Washago",
         "Barrie",
         "Oro-Medonte"
-      ]
+      ],
+      "eyebrow": "Service Area"
     }
   ],
   "faqs": [
@@ -153,5 +160,11 @@
       "text": "Rural driveways, laneways, and interlock throughout Oro-Medonte Township.",
       "cta": "View Oro-Medonte paving services →"
     }
-  ]
+  ],
+  "faqHeading": "Paving Questions for Gravenhurst Property Owners",
+  "faqEyebrow": "FAQ",
+  "relatedHeading": "Related Pages",
+  "relatedEyebrow": "Explore More",
+  "ctaHeading": "Serving Gravenhurst and Muskoka|Get Your Free Quote",
+  "heroEyebrow": "Serving Gravenhurst and Muskoka"
 }

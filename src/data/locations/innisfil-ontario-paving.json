@@ -23,7 +23,8 @@
         "West Ontario Paving works across both. We install new driveways and interlock for homeowners in Innisfil's newer communities, complete full rebuilds on ageing lakefront properties, and handle commercial and industrial paving throughout the Innisfil Beach Road and Highway 400 service corridors. The same crew and the same materials on every job, whether it is a small residential driveway or a large commercial lot.",
         "As a family-owned company since 1994, we do not subcontract. When you book with West Ontario Paving, that is who shows up."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Innisfil and Simcoe County"
     },
     {
       "heading": "Why Innisfil property owners call us:",
@@ -44,7 +45,8 @@
         "Innisfil's soil conditions change considerably depending on where in the township you are. The Lake Simcoe shoreline communities of Alcona, Gilford, and Lefroy sit on sandy and silty soils deposited by the lake, which drain well but shift under load and require a properly compacted granular base to support pavement long-term. Moving inland and north toward the newer subdivisions, the soils become heavier, with more clay content and greater susceptibility to frost heave.",
         "We assess soil type and drainage on every Innisfil job before quoting and set the base depth to match what the site actually needs. The Innisfil Beach Road and Highway 400 corridors handle significant commercial traffic. We use commercial-grade asphalt and base specifications on every Innisfil commercial job regardless of size."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Local Knowledge"
     },
     {
       "heading": "Paving Services Available in Innisfil",
@@ -55,7 +57,8 @@
         "Paving Repairs: Crack filling, pothole patching, and resurfacing for Innisfil driveways, with honest assessment of whether a repair or full rebuild is the right call.",
         "Interlocking Stone: Driveways, patios, walkways, and retaining walls for Innisfil homes and lakefront properties using premium interlock products suited to Lake Simcoe conditions.",
         "Concrete Paving: Concrete driveways, pads, curbs, steps, and commercial applications throughout Innisfil where long-term durability is the priority."
-      ]
+      ],
+      "eyebrow": "What We Do"
     },
     {
       "heading": "What Makes the Difference on a Paving Job",
@@ -66,7 +69,8 @@
         "Commercial-grade materials on every job: We use the same asphalt mix on residential driveways that we use on commercial lots. Ontario winters do not distinguish between the two.",
         "Experienced crews, not subcontractors: West Ontario Paving crews do the work on every Innisfil job. We do not hand your project off to whoever is available that week.",
         "Written quotes, no surprises: You get a clear written quote before any work starts. The price we quote is the price you pay."
-      ]
+      ],
+      "eyebrow": "Why West Ontario Paving"
     },
     {
       "heading": "From First Call to Finished Driveway",
@@ -75,7 +79,8 @@
         "Step One: Call or request a quote: Tell us about your Innisfil property and project. Takes five minutes.",
         "Step Two: On-site consultation: We visit the property, assess the site, and give you a written quote at no charge.",
         "Step Three: Scheduled start date: We confirm a date, show up on time, and complete the work to spec."
-      ]
+      ],
+      "eyebrow": "How It Works"
     },
     {
       "heading": "Areas Served Near Innisfil",
@@ -93,7 +98,8 @@
         "Oro-Medonte",
         "Angus",
         "Stroud"
-      ]
+      ],
+      "eyebrow": "Service Area"
     }
   ],
   "faqs": [
@@ -154,5 +160,11 @@
       "text": "Serving Oro-Medonte Township with driveways, laneways, and interlock.",
       "cta": "View Oro-Medonte paving services →"
     }
-  ]
+  ],
+  "faqHeading": "Paving Questions for Innisfil Property Owners",
+  "faqEyebrow": "FAQ",
+  "relatedHeading": "Related Pages",
+  "relatedEyebrow": "Explore More",
+  "ctaHeading": "Serving Innisfil and Simcoe County|Get Your Free Quote",
+  "heroEyebrow": "Serving Innisfil and Simcoe County"
 }

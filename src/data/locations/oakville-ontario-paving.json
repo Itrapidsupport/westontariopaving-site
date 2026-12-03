@@ -23,7 +23,8 @@
         "West Ontario Paving has been completing paving and interlock work in Oakville for years. We understand what these properties demand. On the residential side, we install new asphalt driveways, complete full rebuilds on older surfaces, and design and install premium interlocking stone driveways, patios, and entrances that reflect the character of Oakville's finest neighbourhoods. On the commercial side, we pave parking lots, loading areas, and access roads for businesses throughout the Trafalgar Road corridor and the QEW commercial zones.",
         "As a family-owned company since 1994, we bring the same crew and the same standard to every Oakville job. No subcontracting, no hand-offs. The work is done by the people who quoted it."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Oakville and Halton Region"
     },
     {
       "heading": "Why Oakville property owners call us",
@@ -44,7 +45,8 @@
         "Oakville's older residential neighbourhoods sit on clay-dominated soils along the Lake Ontario shoreline and throughout the established south-end communities. Clay soils retain moisture, heave with frost, and put consistent upward pressure on pavement from below. A driveway installed on an insufficient base in these conditions will begin showing stress within a few seasons, and on a property worth what Oakville homes are worth, that is not acceptable. We assess soil and drainage conditions on every job before quoting, and we set the base depth to match what the site requires.",
         "West Ontario Paving assesses soil and drainage conditions on every Oakville job before quoting. The paving season in this part of Ontario runs roughly from May through October. Property owners who want work done in a specific window need to book ahead. The QEW corridor and Oakville's industrial areas handle significant heavy vehicle traffic. We use commercial-grade asphalt and base specifications on every Oakville commercial job regardless of size."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Local Knowledge"
     },
     {
       "heading": "Paving Services Available in Oakville",
@@ -55,7 +57,8 @@
         "Paving Repairs: Crack filling, pothole patching, and resurfacing for Oakville driveways, with honest assessment of whether a repair or full rebuild is the right call.",
         "Interlocking Stone: Premium interlock driveways, patios, walkways, and retaining walls designed and installed to the standard that Oakville's finest neighbourhoods demand.",
         "Concrete Paving: Concrete driveways, pads, steps, curbs, and commercial applications throughout Oakville where durability and finish quality are both non-negotiable."
-      ]
+      ],
+      "eyebrow": "What We Do"
     },
     {
       "heading": "What Makes the Difference on a Paving Job",
@@ -66,7 +69,8 @@
         "Commercial-grade materials on every job: We use the same asphalt mix on residential driveways that we use on commercial lots. Ontario winters do not distinguish between the two.",
         "Experienced crews, not subcontractors: West Ontario Paving crews do the work on every Oakville job. We do not hand your project off to whoever is available that week.",
         "Written quotes, no surprises: You get a clear written quote before any work starts. The price we quote is the price you pay."
-      ]
+      ],
+      "eyebrow": "Why West Ontario Paving"
     },
     {
       "heading": "From First Call to Finished Driveway",
@@ -75,7 +79,8 @@
         "Step One: Call or request a quote: Tell us about your Oakville property and project. Takes five minutes.",
         "Step Two: On-site consultation: We visit the property, assess the site, and give you a written quote at no charge.",
         "Step Three: Scheduled start date: We confirm a date, show up on time, and complete the work to spec."
-      ]
+      ],
+      "eyebrow": "How It Works"
     },
     {
       "heading": "Areas Served Near Oakville",
@@ -93,7 +98,8 @@
         "Iroquois Shore",
         "Georgetown",
         "Milton"
-      ]
+      ],
+      "eyebrow": "Service Area"
     }
   ],
   "faqs": [
@@ -154,5 +160,11 @@
       "text": "Serving Mississauga and Peel Region with asphalt, concrete, interlock, and repairs.",
       "cta": "View Mississauga paving services →"
     }
-  ]
+  ],
+  "faqHeading": "Paving Questions for Oakville Property Owners",
+  "faqEyebrow": "FAQ",
+  "relatedHeading": "Related Pages",
+  "relatedEyebrow": "Explore More",
+  "ctaHeading": "Serving Oakville and Halton Region|Get Your Free Quote",
+  "heroEyebrow": "Serving Oakville and Halton Region"
 }

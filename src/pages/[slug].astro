@@ -57,6 +57,7 @@ if (faqs.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
   <section class="phero">
     <div class="phero__txt">
       <p class="phero__crumb in-rise" style="--d:.05s"><a href={`${b}/`}>Home</a> / Service areas / {label}</p>
+      {d.heroEyebrow && <p class="eyb in-rise" style="--d:.08s">{d.heroEyebrow}</p>}
       <h1 class="phero__h loc__h1"><span class="ln"><span class="in-word" style="--d:0.10s">{plain(d.h1) || d.title}</span></span></h1>
       {d.intro && <p class="phero__lede in-rise" style="--d:.2s" set:html={safe(d.intro).replace(/^<p>|<\/p>$/g, '')} />}
       <div class="hero__btns in-rise" style="--d:.25s">
@@ -82,9 +83,14 @@ if (faqs.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
       <Fragment>
         <section class="loc-sec wrap">
           <div class="loc-sec__head">
-            {plain(s.heading) && <h2 class="loc-sec__h rise-lines">{plain(s.heading)}</h2>}
+            {s.eyebrow && <p class="eyb">{s.eyebrow}</p>}
+            {s.title && <h2 class="loc-sec__h rise-lines">{plain(s.title)}</h2>}
+            {plain(s.heading) && (s.title
+              ? <h3 class="loc-sec__h3">{plain(s.heading)}</h3>
+              : <h2 class="loc-sec__h rise-lines">{plain(s.heading)}</h2>)}
           </div>
           <div class="loc-sec__body fade">
+            {s.subheading && <h3 class="loc-sec__h3">{plain(s.subheading)}</h3>}
             {(s.paragraphs ?? []).map((p: string) => <p set:html={safe(p)} />)}
             {(s.bullets ?? []).length > 0 && <ul class="loc-list">{s.bullets.map((t: string) => <li set:html={safe(t)} />)}</ul>}
           </div>
@@ -97,7 +103,7 @@ if (faqs.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
 
     {faqs.length > 0 && (
       <section class="loc-sec loc-faq wrap" aria-labelledby="faq-h">
-        <div class="loc-sec__head"><p class="eyb">FAQ</p><h2 class="loc-sec__h" id="faq-h">Paving questions for {label} property owners</h2></div>
+        <div class="loc-sec__head"><p class="eyb">{d.faqEyebrow || 'FAQ'}</p><h2 class="loc-sec__h" id="faq-h">{d.faqHeading || `Paving questions for ${label} property owners`}</h2></div>
         <div class="loc-sec__body">
           {faqs.map((f: any) => (
             <details class="loc-q">
@@ -112,7 +118,8 @@ if (faqs.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
 
   {related.length > 0 && (
     <section class="loc-rel wrap" aria-labelledby="rel-h">
-      <h2 class="sr" id="rel-h">Related paving services</h2>
+      {d.relatedEyebrow && <p class="eyb">{d.relatedEyebrow}</p>}
+      <h2 class={d.relatedHeading ? 'loc-sec__h loc-rel__h' : 'sr'} id="rel-h">{d.relatedHeading || 'Related paving services'}</h2>
       <ul class="loc-rel__grid">
         {related.map((c: any) => (
           <li><a class="loc-rel__card fade" href={`${b}${c.href}`}>
@@ -128,7 +135,9 @@ if (faqs.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
   <section class="band">
     <div class="wrap band__in">
       <div>
-        <h2 class="rise-lines">Serving {label}: get your free quote</h2>
+        {d.ctaHeading
+          ? <h2 class="rise-lines">{d.ctaHeading.split('|').map((t: string, i: number) => <Fragment>{i > 0 && <br />}{t}</Fragment>)}</h2>
+          : <h2 class="rise-lines">Serving {label}: get your free quote</h2>}
         {d.ctaText && <p class="loc-cta__t fade" set:html={safe(d.ctaText)} />}
         <div class="hero__btns fade" style="margin-top:28px">
           <a class="btn btn--ink btn--lg mag" href={`${b}/request-a-quote/`}><span>Request a free quote</span></a>
@@ -147,6 +156,8 @@ if (faqs.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
 
 <style>
   .loc-rel { padding-block: 0 var(--sec-s); }
+  .loc-rel__h { margin-bottom: clamp(20px, 2vw, 32px); }
+  .loc-sec__h3 { font-family: var(--disp); font-weight: 600; font-size: clamp(1.15rem, 1rem + .5vw, 1.45rem); line-height: 1.2; letter-spacing: -.01em; margin: 14px 0 6px; color: var(--ink); }
   .loc-rel__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 24px); }
   .loc-rel__grid > li { min-width: 0; display: flex; }
   .loc-rel__card { flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 24px 22px 18px; border: 1px solid var(--line); border-top: 4px solid var(--red); background: #fff; text-decoration: none; color: var(--ink); transition: box-shadow .3s ease, transform .3s ease; }

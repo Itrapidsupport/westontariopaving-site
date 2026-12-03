@@ -21,7 +21,8 @@
       "paragraphs": [
         "The Blue Mountains is one of Ontario's most desirable recreational areas, and the properties here reflect that. Chalet driveways on steep escarpment lots. Long access roads leading to resort-adjacent properties. Interlock patios and walkways on homes that need to look as good as the setting. The paving work here has to meet a higher standard because the properties themselves are a significant investment. West Ontario Paving has been completing work in The Blue Mountains and the broader Grey County area for years. We know the terrain. The Niagara Escarpment creates steep grades and complex drainage conditions that require careful site assessment before any paving begins. A driveway on a hillside lot near the ski village needs a different approach than one on a flat residential street, and we plan accordingly. A large portion of Blue Mountains property owners are based in the GTA and manage their properties remotely. We work with that reality. Free quotes can be arranged around your visit schedule, we communicate clearly throughout the job, and the finished work is something you will not need to revisit before next season."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "The Blue Mountains and Grey County"
     },
     {
       "heading": "Why Blue Mountains property owners call us",
@@ -40,7 +41,9 @@
       "paragraphs": [
         "The Blue Mountains sits along the Niagara Escarpment, one of Ontario's most geologically significant landforms. The escarpment creates dramatic elevation changes across short distances, and many properties in the area involve driveways that climb, curve, or cut across grades that would be straightforward to pave incorrectly. Water runoff on a steep driveway needs to be managed carefully: without proper cross-slopes and drainage channels, water finds its own path and undermines the base within a few seasons. We assess site conditions on every Blue Mountains job before quoting, and the base preparation plan reflects what that property actually requires. The paving season in this part of Ontario runs roughly from May through October. Property owners who want work done in a specific window need to book ahead. We select asphalt mixes and base depths for the conditions this area actually receives, not for average Ontario weather."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Local Knowledge",
+      "subheading": "Steep grades, heavy snowfall, and properties that need to impress"
     },
     {
       "heading": "Paving Services Available in The Blue Mountains",
@@ -51,7 +54,8 @@
         "Paving Repairs — Crack filling, pothole patching, and resurfacing on existing asphalt surfaces, including seasonal inspection and repair before peak use periods.",
         "Interlocking Stone — Premium interlock driveways, patios, walkways, and retaining walls designed to handle escarpment conditions and complement high-end properties.",
         "Concrete Paving — Concrete driveways, pads, steps, and aprons for Blue Mountains properties where long-term durability and appearance both matter."
-      ]
+      ],
+      "eyebrow": "What We Do"
     },
     {
       "heading": "What Makes the Difference on a Paving Job",
@@ -62,7 +66,8 @@
         "Finish quality that fits the property — Resort-area properties set a visual standard. Our interlock and asphalt work is installed to a finish that holds up to that standard.",
         "Remote owner communication — If you are managing the property from the GTA, we keep you informed throughout the job. No surprises, no chasing for updates.",
         "Written quotes, no surprises — You get a clear written quote before any work starts. The price we quote is the price you pay."
-      ]
+      ],
+      "eyebrow": "Why West Ontario Paving"
     },
     {
       "heading": "From First Call to Finished Driveway",
@@ -71,7 +76,8 @@
         "Step One: Call or request a quote — Tell us about your Blue Mountains property and project. Takes five minutes.",
         "Step Two: On-site consultation — We visit the property, assess the site, and give you a written quote at no charge.",
         "Step Three: Scheduled start date — We confirm a date, show up on time, and complete the work to spec."
-      ]
+      ],
+      "eyebrow": "How It Works"
     },
     {
       "heading": "Areas Served Near The Blue Mountains",
@@ -89,7 +95,9 @@
         "Craigleith",
         "Owen Sound",
         "Stayner"
-      ]
+      ],
+      "title": "Areas Served Near The Bue Mountains",
+      "eyebrow": "Service Area"
     }
   ],
   "faqs": [
@@ -146,5 +154,10 @@
       "text": "Rural driveways, laneways and interlock throughout Oro-Medonte Township.",
       "cta": "See Oro-Medonte paving services →"
     }
-  ]
+  ],
+  "faqHeading": "Paving Questions for Blue Mountains Property Owners",
+  "faqEyebrow": "FAQ",
+  "relatedHeading": "Related Pages",
+  "relatedEyebrow": "Explore More",
+  "ctaHeading": "Serving The Blue Mountains and Grey County|Get Your Free Quote"
 }

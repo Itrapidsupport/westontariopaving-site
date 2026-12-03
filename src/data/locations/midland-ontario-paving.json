@@ -21,7 +21,8 @@
       "paragraphs": [
         "Midland is a working Georgian Bay town with deep roots and a strong sense of community. The older residential streets in the core, around King Street, Elizabeth Street, and the established neighbourhoods east and west of downtown, carry a stock of driveways that have been through 30 or more Ontario winters. Many are past the point where a simple resurface will hold. The waterfront areas along Georgian Bay and Little Lake bring a different kind of demand: properties where the driveway and hardscaping need to stand up to heavy lake-effect snow and the most demanding freeze-thaw conditions in the region. West Ontario Paving serves Midland and the surrounding area across all of that. We complete residential driveway installations, full rebuilds on failing surfaces, commercial parking lot work along the King Street and Highway 93 corridors, and interlock driveways and patios for homeowners who want something that lasts and looks right for the setting. As a family-owned company since 1994, we bring the same crew and the same standard to every Midland job. No subcontracting. The people who quote your job are the ones who show up on site."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Midland and Southern Georgian Bay"
     },
     {
       "heading": "Why Midland property owners call us",
@@ -41,7 +42,8 @@
         "Heavy lake-effect snow, marine-influenced freeze-thaw cycling, and an older housing stock",
         "Midland sits on the southeastern shore of Georgian Bay, which means the town receives some of the heaviest snowfall accumulation in Ontario. Georgian Bay lake-effect snow events are intense and repeated through the winter months, and the freeze-thaw cycling that follows each event puts pavement under consistent stress from below. A driveway built on an undersized base in this climate will show it within a few seasons: cracking along the edges, heaving at expansion joints, and deteriorating from the bottom up. We assess both soil type and drainage on every Midland job before quoting, and we do not apply a blanket specification when the site calls for something different. The King Street corridor and Highway 93 approach handle significant year-round commercial traffic. We use commercial-grade asphalt and base specifications on every Midland commercial job regardless of size."
       ],
-      "bullets": []
+      "bullets": [],
+      "eyebrow": "Local Knowledge"
     },
     {
       "heading": "Paving Services Available in Midland",
@@ -52,7 +54,8 @@
         "Paving Repairs: Crack filling, pothole patching, and resurfacing for Midland properties, with honest assessment of whether a repair or full rebuild is the right call.",
         "Interlocking Stone: Driveways, patios, walkways, and retaining walls for Midland homes using premium interlock products suited to Georgian Bay's freeze-thaw climate.",
         "Concrete Paving: Concrete driveways, pads, curbs, steps, and commercial applications throughout Midland where long-term durability is the priority."
-      ]
+      ],
+      "eyebrow": "What We Do"
     },
     {
       "heading": "What Makes the Difference on a Paving Job",
@@ -63,7 +66,8 @@
         "Commercial-grade materials on every job: We use the same asphalt mix on residential driveways that we use on commercial lots. Georgian Bay winters do not distinguish between the two.",
         "Experienced crews, not subcontractors: West Ontario Paving crews do the work on every Midland job. We do not hand your project off to whoever is available that week.",
         "Written quotes, no surprises: You get a clear written quote before any work starts. The price we quote is the price you pay."
-      ]
+      ],
+      "eyebrow": "Why West Ontario Paving"
     },
     {
       "heading": "From First Call to Finished Driveway",
@@ -72,7 +76,8 @@
         "Step One: Call or request a quote. Tell us about your Midland property and project. Takes five minutes.",
         "Step Two: On-site consultation. We visit the property, assess the site, and give you a written quote at no charge.",
         "Step Three: Scheduled start date. We confirm a date, show up on time, and complete the work to spec."
-      ]
+      ],
+      "eyebrow": "How It Works"
     },
     {
       "heading": "Areas Served Near Midland",
@@ -90,7 +95,8 @@
         "Collingwood",
         "Orillia",
         "Coldwater"
-      ]
+      ],
+      "eyebrow": "Service Area"
     }
   ],
   "faqs": [
@@ -147,5 +153,11 @@
       "text": "Serving Orillia and the surrounding Simcoe County area with asphalt, concrete, interlock, and repairs.",
       "cta": "View Orillia paving services →"
     }
-  ]
+  ],
+  "faqHeading": "Paving Questions for Midland Property Owners",
+  "faqEyebrow": "FAQ",
+  "relatedHeading": "Related Pages",
+  "relatedEyebrow": "Explore More",
+  "ctaHeading": "Serving Midland and Southern Georgian Bay|Get Your Free Quote",
+  "heroEyebrow": "Serving Midland and Southern Georgian Bay"
 }
