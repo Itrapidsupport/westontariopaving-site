@@ -2,11 +2,12 @@
 import Base from '../layouts/Base.astro';
 import Pic from '../components/Pic.astro';
 import { tollFree } from '../data/site.js';
+import archive from '../data/gallery-archive.json';
 const b = import.meta.env.BASE_URL.replace(/\/$/, '');
 // v3: near-duplicates (row, roller2, paver, u0) dropped; columns balanced
 const gal = ['hero','house','lot','roller','curve','row2','tearup','smooth','edge','machine','truckcab','loader','skid2','trucks','truck','drive3','townroll','walk','u14','curve2','dump2','open','paver2','speedy','stairs'];
 ---
-<Base title="Our work | West Ontario Paving" description="Photos from West Ontario Paving job sites: residential driveways, commercial parking lots, interlock and the crews and trucks that do the work." path="gallery/" preload="edge" preloadSizes="(min-width: 900px) 45vw, 100vw" cta="trucks2">
+<Base title="Our work | West Ontario Paving" description="Over 140 photos from West Ontario Paving job sites: asphalt driveways, commercial parking lots, interlock patios, stamped concrete and the crews and trucks that do the work." path="gallery/" preload="edge" preloadSizes="(min-width: 900px) 45vw, 100vw" cta="trucks2">
   <section class="phero">
     <div class="phero__txt">
       <p class="phero__crumb in-rise" style="--d:.05s"><a href={`${b}/`}>Home</a> / Our work</p>
@@ -20,6 +21,45 @@ const gal = ['hero','house','lot','roller','curve','row2','tearup','smooth','edg
     <div class="phero__ph in-wipe" style="--d:.1s"><div class="px-hero"><Pic k="edge" eager sizes="(min-width: 900px) 45vw, 100vw" pos="50% 60%" /></div></div>
   </section>
   <section class="gal wrap" aria-label="Project photos">
-    {gal.map((k) => <figure class="reveal"><Pic k={k} sizes="(min-width: 1100px) 31vw, (min-width: 480px) 46vw, 92vw" /></figure>)}
+    {gal.map((k) => <figure class="reveal gal__a"><a href={`${b}/img/${k}-1400.webp`} data-lb><Pic k={k} sizes="(min-width: 1100px) 31vw, (min-width: 480px) 46vw, 92vw" /></a></figure>)}
+    {archive.map((p) => <figure class="gal__a"><a href={`${b}/gallery/full/${p.n}.jpg`} data-lb data-w={p.fw} data-h={p.fh}><img src={`${b}/gallery/thumb/${p.n}.jpg`} width={p.w} height={p.h} alt={p.alt} loading="lazy" decoding="async" /></a></figure>)}
   </section>
+  <dialog class="lb" aria-label="Photo viewer">
+    <img class="lb__img" alt="" />
+    <p class="lb__cap"></p>
+    <button class="lb__btn lb__x" type="button" aria-label="Close">&times;</button>
+    <button class="lb__btn lb__prev" type="button" aria-label="Previous photo">&#8249;</button>
+    <button class="lb__btn lb__next" type="button" aria-label="Next photo">&#8250;</button>
+  </dialog>
+  <style is:global>
+    .gal__a a { display: block; cursor: zoom-in; }
+    .gal__a img { transition: transform .4s ease, opacity .3s; }
+    .gal__a a:hover img { transform: scale(1.03); }
+    .lb { padding: 0; border: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; background: rgba(10,10,10,.94); color: #fff; }
+    .lb[open] { display: grid; place-items: center; }
+    .lb::backdrop { background: rgba(0,0,0,.8); }
+    .lb__img { max-width: 94vw; max-height: 84dvh; width: auto; height: auto; object-fit: contain; }
+    .lb__cap { position: absolute; left: 0; right: 0; bottom: 14px; text-align: center; font-size: .95rem; opacity: .85; padding: 0 64px; }
+    .lb__btn { position: absolute; background: rgba(0,0,0,.45); color: #fff; border: 0; width: 52px; height: 52px; font-size: 2.2rem; line-height: 1; cursor: pointer; border-radius: 50%; }
+    .lb__btn:hover, .lb__btn:focus-visible { background: #DC1C2E; }
+    .lb__x { top: 14px; right: 14px; }
+    .lb__prev { left: 12px; top: 50%; transform: translateY(-50%); }
+    .lb__next { right: 12px; top: 50%; transform: translateY(-50%); }
+  </style>
+  <script is:inline>
+    (() => {
+      const links = [...document.querySelectorAll('a[data-lb]')];
+      const d = document.querySelector('.lb'); if (!d || !links.length) return;
+      const im = d.querySelector('.lb__img'), cap = d.querySelector('.lb__cap'); let i = 0;
+      const show = (n) => { i = (n + links.length) % links.length; const a = links[i], t = a.querySelector('img'); im.src = a.href; im.alt = t.alt; cap.textContent = t.alt + '  (' + (i + 1) + ' / ' + links.length + ')'; };
+      links.forEach((a, n) => a.addEventListener('click', (e) => { e.preventDefault(); show(n); d.showModal(); }));
+      d.querySelector('.lb__x').onclick = () => d.close();
+      d.querySelector('.lb__prev').onclick = () => show(i - 1);
+      d.querySelector('.lb__next').onclick = () => show(i + 1);
+      d.addEventListener('click', (e) => { if (e.target === d) d.close(); });
+      d.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') show(i - 1); if (e.key === 'ArrowRight') show(i + 1); });
+      let x0 = null; d.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+      d.addEventListener('touchend', (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1)); x0 = null; });
+    })();
+  </script>
 </Base>
