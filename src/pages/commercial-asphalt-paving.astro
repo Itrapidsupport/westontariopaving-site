@@ -9,7 +9,7 @@ const b = import.meta.env.BASE_URL.replace(/\/$/, '');
     <div class="phero__txt">
       <p class="phero__crumb in-rise" style="--d:.05s"><a href={`${b}/`}>Home</a> / Commercial paving</p>
       <h1 class="phero__h"><span class="ln"><span class="in-word" style="--d:0.10s">Commercial</span></span><span class="ln"><span class="in-word" style="--d:0.18s">asphalt paving</span></span></h1>
-      <p class="phero__lede in-rise" style="--d:.2s">Long-lasting, durable surfaces built to handle the daily traffic of your business.</p>
+      <p class="phero__lede in-rise" style="--d:.2s">Our goal is to exceed your expectations and deliver a long-lasting and durable surface that can withstand the daily traffic of your business. Our services include asphalt paving, resurfacing, striping, and repair.</p>
       <div class="hero__btns in-rise" style="--d:.25s">
         <a class="btn btn--red btn--lg mag" href={`${b}/request-a-quote/`}><span>Request a free quote</span></a>
         <a class="btn btn--line btn--lg mag" href={`tel:${tollFree.tel}`}><span>Call {tollFree.num}</span></a>
@@ -19,10 +19,9 @@ const b = import.meta.env.BASE_URL.replace(/\/$/, '');
   </section>
   <section class="prose wrap">
     <div class="prose__copy">
-      <p class="lead brighten">We understand the importance of a well-maintained, good-looking commercial property, and we’re here to make that happen for you.</p>
-      <p class="fade">Our team uses top-of-the-line equipment and techniques to ensure that the job is done efficiently and effectively. From analyzing the site to completing the final touches, our team is dedicated to providing you with exceptional service every step of the way.</p>
-      <p class="fade">We understand that time is precious, and our goal is to complete the job as quickly as possible, without compromising quality.</p>
-      <p class="fade">Whether you need a new parking lot or driveway, or just need repairs to your existing pavement, our team is here to help, at a competitive price.</p>
+      <p class="lead brighten">We understand the importance of having a well-maintained, aesthetically pleasing commercial property, and we’re here to make that happen for you.</p>
+      <p class="fade">Our team uses top-of-the-line equipment and techniques to ensure that the job is done efficiently and effectively. From analyzing the site to completing the final touches, our team is dedicated to providing you with exceptional service every step of the way. We understand that time is precious, and our goal is to complete the job as quickly as possible, without compromising quality.</p>
+      <p class="fade">So if you’re in need of commercial paving services, don’t hesitate to reach out to us. We’re confident that we can provide you with a finished product that you’ll be proud of.</p>
       <a class="tlink fade" href={`${b}/request-a-quote/`}>Request a free quote</a>
     </div>
     <div class="prose__ph">
@@ -40,5 +39,18 @@ const b = import.meta.env.BASE_URL.replace(/\/$/, '');
         <li>New pavement installation</li><li>Grading</li><li>Asphalt repair</li><li>Resurfacing</li><li>Striping</li>
       </ul>
     </div>
+    <div class="wrap band__txt fade">
+      <p>Our team is experienced in all aspects of commercial paving, including the installation of new pavement, grading, asphalt repair, and resurfacing. We use high-quality materials and state-of-the-art equipment to ensure that your business’s property looks great and functions properly for years to come.</p>
+      <p>Whether you need a new parking lot or driveway, or just need repairs to your existing pavement, our team is here to help. We understand the importance of having a safe and welcoming commercial space, and we’re committed to providing you with the best possible service at a competitive price.</p>
+      <p>Contact us today to learn more about our commercial paving services and how we can help transform your property with new, high-quality pavement.</p>
+      <p>Contact us today to schedule a consultation and get a free quote for our commercial paving services. Let us help you enhance the appearance and functionality of your business property.</p>
+      <div class="hero__btns"><a class="btn btn--ink btn--lg mag" href={`${b}/request-a-quote/`}><span>Request a free quote</span></a><a class="btn btn--line btn--lg mag" href={`tel:${tollFree.tel}`}><span>Call {tollFree.num}</span></a></div>
+    </div>
   </section>
 </Base>
+
+<style>
+  .band__txt { padding-bottom: var(--sec-s); margin-top: calc(var(--sec-s) * -.4); display: grid; gap: 16px; font-size: clamp(17px, 1rem + .2vw, 19px); line-height: 1.55; }
+  .band__txt > p { max-width: 75ch; }
+  .band__txt .hero__btns { margin-top: 12px; }
+</style>

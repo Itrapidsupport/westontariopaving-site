@@ -9,7 +9,7 @@ const b = import.meta.env.BASE_URL.replace(/\/$/, '');
     <div class="phero__txt">
       <p class="phero__crumb in-rise" style="--d:.05s"><a href={`${b}/`}>Home</a> / Residential paving</p>
       <h1 class="phero__h"><span class="ln"><span class="in-word" style="--d:0.10s">Residential</span></span><span class="ln"><span class="in-word" style="--d:0.18s">asphalt paving</span></span></h1>
-      <p class="phero__lede in-rise" style="--d:.2s">Residential paving built to last. We install strong, cost-effective, eco-friendly driveways, backed by over 30 years of experience.</p>
+      <p class="phero__lede in-rise" style="--d:.2s">Our expertise lies in residential paving solutions that are built to last. With over three decades of experience behind us, we guarantee a driveway that is strong, cost-effective, and eco-friendly.</p>
       <div class="hero__btns in-rise" style="--d:.25s">
         <a class="btn btn--red btn--lg mag" href={`${b}/request-a-quote/`}><span>Request a free quote</span></a>
         <a class="btn btn--line btn--lg mag" href={`tel:${tollFree.tel}`}><span>Call {tollFree.num}</span></a>
@@ -19,10 +19,10 @@ const b = import.meta.env.BASE_URL.replace(/\/$/, '');
   </section>
   <section class="prose wrap">
     <div class="prose__copy">
-      <p class="lead brighten">Looking for a durable, affordable and sustainable driveway?</p>
-      <p class="fade">Whether it’s maintenance or a complete new driveway, our team handles it. A properly done driveway makes your home look newer and adds to its value.</p>
-      <p class="fade">If you’re struggling with any paving-related issue, give us a call and we’ll help you solve it. Our residential paving services are designed around your needs.</p>
-      <p class="fade">Get in touch today for a free quote on a beautiful, sustainable driveway that will last for years to come.</p>
+      <p class="lead brighten">Looking for a durable, affordable, and sustainable driveway? Look no further!</p>
+      <p class="fade">With over 30 years of experience under our belts, we have the expertise to provide you with exactly what you need. Whether it's maintenance work or a complete driveway installation, our team is always ready for the challenge. We take pride in delivering the perfect driveway that will make your home look 10 years younger and significantly add to its value.</p>
+      <p class="fade">At our core, we are problem solvers. So, if you're struggling with any paving-related issues, just give us a call and we'll help you solve it. Our residential paving services are designed to cater to your needs.</p>
+      <p class="fade">Get in touch today and let us help you create a beautiful and sustainable driveway that will last for years to come.</p>
       <a class="tlink fade" href={`${b}/request-a-quote/`}>Request a free quote</a>
     </div>
     <div class="prose__ph">
@@ -40,5 +40,17 @@ const b = import.meta.env.BASE_URL.replace(/\/$/, '');
         <li>Private driveways</li><li>Sidewalks</li><li>Pathways</li><li>Private tennis courts</li><li>Private parking lots</li>
       </ul>
     </div>
+    <div class="wrap band__txt fade">
+      <p>Our residential paving services include private driveways, sidewalks, pathways, private tennis courts, and private parking lots. So, whatever your paving needs are, we've got you covered!</p>
+      <p>We're a friendly team and we can't wait to work with you on your next paving project.</p>
+      <p>Give us a call today and let's get started on creating the perfect driveway for your home.</p>
+      <div class="hero__btns"><a class="btn btn--ink btn--lg mag" href={`${b}/request-a-quote/`}><span>Request a free quote</span></a><a class="btn btn--line btn--lg mag" href={`tel:${tollFree.tel}`}><span>Call {tollFree.num}</span></a></div>
+    </div>
   </section>
 </Base>
+
+<style>
+  .band__txt { padding-bottom: var(--sec-s); margin-top: calc(var(--sec-s) * -.4); display: grid; gap: 16px; font-size: clamp(17px, 1rem + .2vw, 19px); line-height: 1.55; }
+  .band__txt > p { max-width: 75ch; }
+  .band__txt .hero__btns { margin-top: 12px; }
+</style>

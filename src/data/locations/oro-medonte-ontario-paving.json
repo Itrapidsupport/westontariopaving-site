@@ -127,5 +127,31 @@
       "alt": "Close-up texture of fresh asphalt in Oro-Medonte, Ontario"
     }
   ],
-  "ctaText": "West Ontario Paving provides free on-site consultations throughout Oro-Medonte and the surrounding Simcoe County area. Call us or fill out our quote form and we will be in touch within one business day."
+  "ctaText": "West Ontario Paving provides free on-site consultations throughout Oro-Medonte and the surrounding Simcoe County area. Call us or fill out our quote form and we will be in touch within one business day.",
+  "relatedCards": [
+    {
+      "title": "Residential Paving",
+      "href": "/residential-commercial-paving-services/",
+      "text": "Full details on residential asphalt and concrete paving across Ontario",
+      "cta": "View Residential Paving Services →"
+    },
+    {
+      "title": "Commercial Paving",
+      "href": "/commercial-asphalt-paving/",
+      "text": "Parking lots, loading zones, and commercial surfaces built to handle heavy traffic and Ontario winters.",
+      "cta": "View commercial services →"
+    },
+    {
+      "title": "Barrie Paving Services",
+      "href": "/barrie-ontario-paving/",
+      "text": "Serving Barrie and Simcoe County with asphalt, concrete, interlock, and repairs.",
+      "cta": "View Barrie Paving Services →"
+    },
+    {
+      "title": "Gravenhurst Paving Services",
+      "href": "/gravenhurst-ontario-paving/",
+      "text": "Serving Gravenhurst and the Muskoka region with asphalt, interlock, and repairs.",
+      "cta": "View Gravenhurst paving services →"
+    }
+  ]
 }

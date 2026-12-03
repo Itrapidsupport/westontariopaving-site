@@ -9,7 +9,7 @@ const b = import.meta.env.BASE_URL.replace(/\/$/, '');
     <div class="phero__txt">
       <p class="phero__crumb in-rise" style="--d:.05s"><a href={`${b}/`}>Home</a> / Request a free quote</p>
       <h1 class="phero__h"><span class="ln"><span class="in-word" style="--d:0.10s">Request a</span></span><span class="ln"><span class="in-word" style="--d:0.18s">free quote</span></span></h1>
-      <p class="phero__lede in-rise" style="--d:.2s">We offer a free on-site consultation for residential and commercial projects. One of our sales representatives will contact you within 24 hours to book an&nbsp;appointment.</p>
+      <p class="phero__lede in-rise" style="--d:.2s">West Ontario Paving Ltd offers a free onsite consultation for your residential and commercial needs. Please fill out the form below and one of our sales representatives will contact you within 24 hours to make an&nbsp;appointment.</p>
       <div class="hero__btns in-rise" style="--d:.25s">
         <a class="btn btn--red btn--lg mag" href="#qf"><span>Start the form</span></a>
         <a class="btn btn--line btn--lg mag" href={`tel:${tollFree.tel}`}><span>Call {tollFree.num}</span></a>
@@ -20,6 +20,7 @@ const b = import.meta.env.BASE_URL.replace(/\/$/, '');
   <section class="quote wrap">
     <aside class="quote__aside">
       <h2 class="sec-h rise-lines">Prefer to call?</h2>
+      <p class="fade">Alternatively, you may call our office:</p>
       <ul class="quote__phones fade">{biz.phones.map((p) => <li><a href={`tel:${p.tel}`}><span>{p.label}</span>{p.num}</a></li>)}</ul>
       <p class="fade"><a href={`mailto:${biz.email}`}>{biz.email}</a><br />{biz.street}<br />{biz.city}, Ontario {biz.postal}<br />Office hours: {biz.hours}</p>
       <figure class="quote__ph reveal"><div class="px"><Pic k="truck" sizes="(min-width: 900px) 34vw, 92vw" pos="50% 40%" /></div></figure>

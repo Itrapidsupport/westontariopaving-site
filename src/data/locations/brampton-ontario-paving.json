@@ -1,8 +1,8 @@
 {
   "slug": "brampton-ontario-paving",
   "title": "Brampton Ontario Paving",
-  "metaTitle": "Asphalt & Concrete Paving in Brampton, Ontario | West Ontario Paving",
-  "metaDescription": "West Ontario Paving has been laying asphalt, concrete, and interlocking stone across Ontario since 1994.",
+  "metaTitle": "Brampton Paving | Asphalt, Concrete & Interlock | West Ontario Paving",
+  "metaDescription": "West Ontario Paving installs and repairs asphalt, concrete, and interlock in Brampton, ON. Residential and commercial. Family-owned, 30+ years. Free quotes.",
   "h1": "Asphalt & Concrete Paving in Brampton, Ontario",
   "intro": "West Ontario Paving has been laying asphalt, concrete, and interlocking stone across Ontario since 1994. We serve Brampton and the broader Peel Region with the same experienced crews on every job. Residential driveways, commercial parking lots, interlock, concrete, and repairs.",
   "sections": [
@@ -120,5 +120,31 @@
       "alt": "Crew smoothing fresh asphalt on a paving job in Brampton"
     }
   ],
-  "ctaText": "West Ontario Paving provides free on-site consultations throughout Brampton and the surrounding area. Call us or fill out our quote form and we will be in touch within one business day."
+  "ctaText": "West Ontario Paving provides free on-site consultations throughout Brampton and the surrounding area. Call us or fill out our quote form and we will be in touch within one business day.",
+  "relatedCards": [
+    {
+      "title": "Residential Paving",
+      "href": "/residential-commercial-paving-services/",
+      "text": "Full details on residential asphalt and concrete paving across Ontario",
+      "cta": "View Residential Paving Services →"
+    },
+    {
+      "title": "Commercial Paving",
+      "href": "/commercial-asphalt-paving/",
+      "text": "Parking lots, loading zones, and commercial surfaces built to handle heavy traffic and Ontario winters.",
+      "cta": "View commercial services →"
+    },
+    {
+      "title": "Mississauga Paving Services",
+      "href": "/mississauga-ontario-paving/",
+      "text": "Serving Mississauga and the surrounding Peel Region with asphalt, concrete, interlock, and repairs.",
+      "cta": "View Mississauga paving services →"
+    },
+    {
+      "title": "Etobicoke Paving Services",
+      "href": "/etobicoke-ontario-paving/",
+      "text": "Serving Etobicoke and west Toronto with asphalt, concrete, interlock, and repairs.",
+      "cta": "View Etobicoke paving services →"
+    }
+  ]
 }

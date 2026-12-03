@@ -32,9 +32,9 @@ const stars = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
         <a class="btn btn--line btn--lg mag" href={`tel:${tollFree.tel}`}><span>Call {tollFree.num}</span></a>
       </div>
       <ul class="hero__row in-rise" style="--d:.35s" aria-label="Why West Ontario Paving">
-        <li><span><b>Family-owned</b> since&nbsp;1994</span></li>
-        <li><span><b>Our own</b> crews and equipment</span></li>
-        <li><span><b>Free</b> on-site consultations</span></li>
+        <li><span><b>Over 35 years</b> of experience</span></li>
+        <li><span><b>Free</b> home consultations</span></li>
+        <li><span><b>Local</b> paving experts</span></li>
       </ul>
     </div>
     <div class="hero__media in-wipe" style="--d:.1s">
@@ -54,9 +54,10 @@ const stars = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
     <div class="stmt__grid">
       <figure class="stmt__ph reveal"><div class="px"><Pic k="paver2" sizes="(min-width: 900px) 56vw, 92vw" pos="50% 62%" /></div></figure>
       <div class="stmt__copy fade">
-        <p>The right paving contractor to enhance the look of your home or revitalize your company’s parking lot can be hard to come by. With help from the team at West Ontario Paving, your home or business can receive reliable, premium paving, interlocking, concrete and jewel stone services.</p>
+        <p>Searching for the right paving contractor to enhance the look of your home or revitalize your company’s car park is hard to come by. But, with help from the team at West Ontario Paving, your home or business can receive reliable, premium paving, interlocking, concrete, and jewel stone services.</p>
         <p>With over 30 years of experience, our team of paving contractors has the ability to complete any job as quickly and efficiently as possible.</p>
-        <p>Contact us for a free consultation; we’ll gladly visit your property and provide you with a free, honest quote.</p>
+        <p>Contact us for a free consultation; we'll gladly visit your property and provide you with a free honest quote.</p>
+        <p>The quality of our paving service combined with the power of our customer service will ensure you, your home, or your business get the paving services you deserve.</p>
         <a class="tlink" href={`${b}/request-a-quote/`}>Request a free quote</a>
       </div>
     </div>
@@ -68,7 +69,8 @@ const stars = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
       <div class="svc__list">
         <p class="eyb">02 — Services</p>
         <h2 id="svc-h" class="sec-h rise-lines">From driveways to parking lots</h2>
-        <p class="svc__lede fade">From driveways, patios and laneways to parking lots, walkways and even tennis courts, our team has the expertise necessary to complete any paving job.</p>
+        <p class="svc__lede fade">From driveways, patios, and laneways, to parking lots, walkways, and even tennis courts, our team has the expertise necessary to complete any paving job.</p>
+        <p class="svc__lede fade">With over 30 years of combined paving experience in both residential and commercial spaces, our team is equipped to handle all your paving needs.</p>
         <ol class="svc__rows">
           {services.map((s, i) => (
             <li class="svc__row" data-i={i}>
@@ -163,12 +165,14 @@ const stars = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
   <!-- HOW IT WORKS -->
   <section class="how wrap" aria-labelledby="how-h">
     <p class="eyb">06 — How it works</p>
-    <h2 id="how-h" class="how__line"><span>Get in touch</span><i aria-hidden="true">→</i><span>Get a quote</span><i aria-hidden="true">→</i><span>Get started</span></h2>
+    <h2 id="how-h" class="sec-h rise-lines">Perfect paving in three simple steps</h2>
+    <p class="how__line" aria-hidden="true"><span>Get in touch</span><i>→</i><span>Get a quote</span><i>→</i><span>Get started</span></p>
     <ol class="how__list">
-      <li class="fade"><b>Get in touch</b>Contact our team of paving specialists and let us know what you’re looking for.</li>
-      <li class="fade"><b>Get a quote</b>Our team will give you a fair and commitment-free quote for your paving project.</li>
-      <li class="fade"><b>Get started</b>If you decide to work with us, we’ll book you in and get started on your paving as soon as possible.</li>
+      <li class="fade"><b>Step One</b><strong class="how__st">Get in Touch</strong>Contact our team of paving specialists and let us know what you’re looking for.</li>
+      <li class="fade"><b>Step Two</b><strong class="how__st">Get a Quote</strong>Our team will give you a fair and commitment-free quote for your paving project.</li>
+      <li class="fade"><b>Step Three</b><strong class="how__st">Get Started</strong>If you decide to work with us, we’ll book you in and get started on your paving as soon as possible.</li>
     </ol>
+    <p class="how__cta fade">Want to install new paving in your home or business? <a class="tlink" href={`${b}/contact-west-ontario-paving/`}>Contact us today</a></p>
   </section>
 
   <!-- AREAS -->
@@ -189,3 +193,10 @@ const stars = (n: number) => '★'.repeat(n) + '☆'.repeat(5 - n);
     </div>
   </section>
 </Base>
+
+<style>
+  .how .how__line { margin-top: 18px; font-size: clamp(1.3rem, .9rem + 1.4vw, 2.4rem); }
+  .how__st { display: block; font-family: var(--disp); font-weight: 600; font-size: clamp(1.2rem, 1rem + .5vw, 1.5rem); color: var(--ink); letter-spacing: -.015em; margin-bottom: 8px; }
+  .svc__lede + .svc__lede { margin-top: 14px; }
+  .how__cta { margin-top: clamp(28px, 3vw, 44px); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; font-weight: 600; font-size: 18px; }
+</style>

@@ -40,6 +40,9 @@ const badges = sections.filter((s: any) => !plain(s.heading) && !(s.paragraphs ?
 const body = sections.filter((s: any) => !badges.includes(s));
 const faqs = (d.faqs ?? []).filter((f: any) => f && f.q);
 const others = locationLinks.filter((l) => l.slug !== d.slug);
+// Old bottom "related services" cards; only link to pages that exist on the new site.
+const live = new Set(['residential-commercial-paving-services', 'residential-asphalt-paving', 'commercial-asphalt-paving', ...locationLinks.map((l) => l.slug)]);
+const related = (d.relatedCards ?? []).filter((c: any) => c && c.title && live.has(String(c.href).replace(/^\/|\/$/g, '')));
 
 const ld: object[] = [
   { '@context': 'https://schema.org', '@type': 'Service', name: plain(d.h1) || d.title, serviceType: 'Paving', provider: { '@type': 'LocalBusiness', name: 'West Ontario Paving' }, areaServed: { '@type': 'City', name: label } },
@@ -107,6 +110,21 @@ if (faqs.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
     )}
   </div>
 
+  {related.length > 0 && (
+    <section class="loc-rel wrap" aria-labelledby="rel-h">
+      <h2 class="sr" id="rel-h">Related paving services</h2>
+      <ul class="loc-rel__grid">
+        {related.map((c: any) => (
+          <li><a class="loc-rel__card fade" href={`${b}${c.href}`}>
+            <h3>{c.title}</h3>
+            {c.text && <p>{c.text}</p>}
+            {c.cta && <span class="tlink">{c.cta.replace(/\s*→\s*$/, '')}</span>}
+          </a></li>
+        ))}
+      </ul>
+    </section>
+  )}
+
   <section class="band">
     <div class="wrap band__in">
       <div>
@@ -126,3 +144,16 @@ if (faqs.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage',
     </div>
   </section>
 </Base>
+
+<style>
+  .loc-rel { padding-block: 0 var(--sec-s); }
+  .loc-rel__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 24px); }
+  .loc-rel__grid > li { min-width: 0; display: flex; }
+  .loc-rel__card { flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 24px 22px 18px; border: 1px solid var(--line); border-top: 4px solid var(--red); background: #fff; text-decoration: none; color: var(--ink); transition: box-shadow .3s ease, transform .3s ease; }
+  .loc-rel__card h3 { font-family: var(--disp); font-weight: 600; font-size: clamp(1.15rem, 1rem + .4vw, 1.4rem); line-height: 1.15; letter-spacing: -.015em; }
+  .loc-rel__card p { color: var(--body); font-size: 16px; flex: 1; }
+  .loc-rel__card .tlink { align-self: flex-start; font-size: 15px; }
+  @media (hover: hover) and (pointer: fine) { .loc-rel__card:hover { box-shadow: 0 14px 34px rgba(0,0,0,.12); transform: translateY(-2px); } }
+  @media (max-width: 1023px) { .loc-rel__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 599px) { .loc-rel__grid { grid-template-columns: 1fr; } }
+</style>

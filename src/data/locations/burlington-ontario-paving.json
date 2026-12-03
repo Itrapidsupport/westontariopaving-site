@@ -1,8 +1,8 @@
 {
   "slug": "burlington-ontario-paving",
   "title": "Burlington, Ontario Paving",
-  "metaTitle": "Burlington Paving Contractor | West Ontario Paving",
-  "metaDescription": "West Ontario Paving has been laying asphalt, concrete, and interlocking stone across Ontario since 1994.",
+  "metaTitle": "Burlington Paving | Asphalt, Interlock & Driveways | West Ontario Paving",
+  "metaDescription": "West Ontario Paving installs and repairs asphalt, interlock, and concrete in Burlington, ON. Established neighbourhoods and QEW corridor. Free quotes. 30+ years.",
   "h1": "Serving Burlington and Halton Region",
   "intro": "West Ontario Paving has been laying asphalt, concrete, and interlocking stone across Ontario since 1994. We serve Burlington and the surrounding Halton Region with the same experienced crews on every job. Residential driveways, commercial parking lots, interlock, concrete, and repairs.",
   "sections": [
@@ -127,5 +127,31 @@
       "alt": "Close-up texture of fresh asphalt surface"
     }
   ],
-  "ctaText": "West Ontario Paving provides free on-site consultations throughout Burlington and the surrounding area. Call us or fill out our quote form and we will be in touch within one business day."
+  "ctaText": "West Ontario Paving provides free on-site consultations throughout Burlington and the surrounding area. Call us or fill out our quote form and we will be in touch within one business day.",
+  "relatedCards": [
+    {
+      "title": "Residential Paving",
+      "href": "/residential-commercial-paving-services/",
+      "text": "Full details on residential asphalt and concrete paving across Ontario",
+      "cta": "View Residential Paving Services →"
+    },
+    {
+      "title": "Commercial Paving",
+      "href": "/commercial-asphalt-paving/",
+      "text": "Parking lots, loading zones, and commercial surfaces built to handle heavy traffic and Ontario winters.",
+      "cta": "View commercial services →"
+    },
+    {
+      "title": "Oakville Paving Services",
+      "href": "/oakville-ontario-paving/",
+      "text": "Serving Oakville and Halton Region with asphalt, concrete, interlock, and repairs.",
+      "cta": "View Oakville paving services →"
+    },
+    {
+      "title": "Mississauga Paving Services",
+      "href": "/mississauga-ontario-paving/",
+      "text": "Serving Mississauga and Peel Region with asphalt, concrete, interlock, and repairs.",
+      "cta": "View Mississauga paving services →"
+    }
+  ]
 }

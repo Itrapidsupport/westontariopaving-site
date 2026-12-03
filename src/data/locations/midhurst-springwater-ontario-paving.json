@@ -118,5 +118,31 @@
       "alt": "Repaved asphalt driveway by West Ontario Paving in Midhurst and Springwater, Ontario"
     }
   ],
-  "ctaText": "West Ontario Paving provides free on-site consultations throughout Midhurst, Springwater Township, and the surrounding area. Call us or fill out our quote form and we will be in touch within one business day."
+  "ctaText": "West Ontario Paving provides free on-site consultations throughout Midhurst, Springwater Township, and the surrounding area. Call us or fill out our quote form and we will be in touch within one business day.",
+  "relatedCards": [
+    {
+      "title": "Residential Paving",
+      "href": "/residential-commercial-paving-services/",
+      "text": "Full details on residential asphalt and concrete paving across Ontario",
+      "cta": "View Residential Paving Services →"
+    },
+    {
+      "title": "Commercial Paving",
+      "href": "/commercial-asphalt-paving/",
+      "text": "Parking lots, loading zones, and commercial surfaces built to handle heavy traffic and Ontario winters.",
+      "cta": "View commercial services →"
+    },
+    {
+      "title": "Innisfil Paving Services",
+      "href": "/innisfil-ontario-paving/",
+      "text": "Serving Barrie and Simcoe County with asphalt, concrete, interlock, and repairs.",
+      "cta": "View Innisfil paving services →"
+    },
+    {
+      "title": "Oro-Medonte Paving Services",
+      "href": "/oro-medonte-ontario-paving/",
+      "text": "Serving Oro-Medonte Township with rural driveways, laneways, and interlock.",
+      "cta": "View Oro-Medonte paving services →"
+    }
+  ]
 }
