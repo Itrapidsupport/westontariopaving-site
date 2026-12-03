@@ -23,7 +23,7 @@ if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   const label = burger.querySelector('.sr');
   const outside = [document.querySelector('main'), document.querySelector('footer'), document.querySelector('.hdr__nav'), document.querySelector('.hdr__logo')].filter(Boolean);
   let y = 0;
-  const focusables = () => [burger, ...$('a, button', menu)];
+  const focusables = () => [burger, ...$('a, button, summary', menu).filter((el) => el.getClientRects().length)];
   const set = (open, restore = true) => {
     burger.setAttribute('aria-expanded', String(open));
     if (label) label.textContent = open ? 'Close menu' : 'Open menu';
@@ -254,4 +254,12 @@ if (!RM && FINE) {
       if (!raf) raf = requestAnimationFrame(loop);
     });
   }
+})();
+
+/* Service areas dropdown: close on outside click / Escape */
+(() => {
+  const dd = document.querySelector('.hdr__dd');
+  if (!dd) return;
+  document.addEventListener('click', (e) => { if (dd.open && !dd.contains(e.target)) dd.open = false; });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && dd.open) { dd.open = false; dd.querySelector('summary')?.focus(); } });
 })();

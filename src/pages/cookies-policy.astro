@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Pic from '../components/Pic.astro';
+import { biz, tollFree } from '../data/site.js';
+const b = import.meta.env.BASE_URL.replace(/\/$/, '');
+// Old page was a Termageddon embed (script) whose licence has lapsed (API returns 404); no archived copy exists. Notice below reflects the new site (no analytics or tracking scripts at build time). Owner should review if analytics are added.
+---
+<Base title="Cookies policy | West Ontario Paving" description="How the West Ontario Paving website uses cookies." path="cookies-policy/" preload="drive3" cta="curve">
+  <section class="phero">
+    <div class="phero__txt">
+      <p class="phero__crumb in-rise" style="--d:.05s"><a href={`${b}/`}>Home</a> / Cookies policy</p>
+      <h1 class="phero__h"><span class="ln"><span class="in-word" style="--d:0.10s">Cookies</span></span><span class="ln"><span class="in-word" style="--d:0.18s">policy</span></span></h1>
+      <p class="phero__lede in-rise" style="--d:.2s">How this website uses cookies and similar technologies.</p>
+      <div class="hero__btns in-rise" style="--d:.25s">
+        <a class="btn btn--red btn--lg mag" href={`${b}/request-a-quote/`}><span>Request a free quote</span></a>
+        <a class="btn btn--line btn--lg mag" href={`tel:${tollFree.tel}`}><span>Call {tollFree.num}</span></a>
+      </div>
+    </div>
+    <div class="phero__ph in-wipe" style="--d:.1s"><div class="px-hero"><Pic k="drive3" eager sizes="(min-width: 900px) 45vw, 100vw" pos="50% 60%" /></div></div>
+  </section>
+  <section class="prose wrap">
+    <div class="prose__copy">
+      <p class="lead brighten">This website does not use advertising or tracking cookies.</p>
+      <p class="fade">Cookies are small text files a website can store in your browser. We do not use cookies to track you across other websites or to show you advertising.</p>
+      <p class="fade">Our hosting provider may set strictly necessary cookies to keep the site secure and working properly. These do not identify you personally.</p>
+      <p class="fade">You can block or delete cookies at any time in your browser settings. The website will still work.</p>
+      <p class="fade">Questions about this policy? Email <a href={`mailto:${biz.email}`}>{biz.email}</a> or call <a href={`tel:${biz.phones[0].tel}`}>{biz.phones[0].num}</a>.</p>
+      <a class="tlink fade" href={`${b}/privacy-policy/`}>Read our privacy policy</a>
+    </div>
+    <div class="prose__ph">
+      <figure class="reveal"><div class="px"><Pic k="curve2" sizes="(min-width: 1180px) 24vw, (min-width: 900px) 46vw, 46vw" /></div></figure>
+      <figure class="reveal"><div class="px"><Pic k="townroll" sizes="(min-width: 1180px) 24vw, (min-width: 900px) 46vw, 46vw" /></div></figure>
+    </div>
+  </section>
+</Base>
