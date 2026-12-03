@@ -30,9 +30,15 @@ const org = {
   description: 'Family-owned residential and commercial paving contractor: asphalt, concrete, interlock and paving repairs across the GTA, Simcoe County and Georgian Bay.',
   address: { '@type': 'PostalAddress', streetAddress: biz.street, addressLocality: biz.city, addressRegion: 'Ontario', postalCode: biz.postal, addressCountry: 'CA' },
   contactPoint: biz.phones.map((p) => ({ '@type': 'ContactPoint', telephone: p.tel, contactType: p.label === 'Toll free' ? 'sales' : 'customer service', areaServed: 'CA-ON' })),
-  areaServed: [...areas.gta, ...areas.simcoe].map((n) => ({ '@type': 'City', name: n })),
+  areaServed: [...new Set([...areas.gta, ...areas.simcoe, ...locationLinks.flatMap((l: any) => String(l.label).split(' & '))])].map((n) => ({ '@type': 'City', name: n })),
   sameAs: [biz.facebook, biz.instagram],
 };
+const site = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': new URL(`${b}/#website`, Astro.site).href, name: biz.name, url: new URL(`${b}/`, Astro.site).href, publisher: { '@id': new URL(`${b}/#business`, Astro.site).href }, inLanguage: 'en-CA' };
+const hasCrumb = (ld as any[]).some((x) => x && x['@type'] === 'BreadcrumbList');
+const crumb = path && !hasCrumb ? [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+  { '@type': 'ListItem', position: 1, name: 'Home', item: new URL(`${b}/`, Astro.site).href },
+  { '@type': 'ListItem', position: 2, name: title.split(' | ')[0], item: canonical },
+] }] : [];
 const nav = [
   ['Residential', 'residential-asphalt-paving/'],
   ['Commercial', 'commercial-asphalt-paving/'],
@@ -75,7 +81,7 @@ const phoneIco = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="curren
   <link rel="icon" href={`${b}/favicon-32.png`} sizes="32x32" type="image/png" />
   <link rel="icon" href={`${b}/favicon-192.png`} sizes="192x192" type="image/png" />
   <link rel="apple-touch-icon" href={`${b}/apple-touch-icon.png`} sizes="180x180" />
-  <script type="application/ld+json" set:html={JSON.stringify([org, ...ld])} />
+  <script type="application/ld+json" set:html={JSON.stringify([org, site, ...ld, ...crumb])} />
   <script is:inline>document.documentElement.classList.add('js'); if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('rm');</script>
 </head>
 <body>
