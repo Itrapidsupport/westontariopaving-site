@@ -1,4 +1,5 @@
 ---
+import { gadsHead } from '../data/gads.js';
 import logoSvg from '../assets/logo.svg?raw';
 import logoWhite from '../assets/logo-white.svg?raw';
 import '@fontsource-variable/inter-tight';
@@ -54,6 +55,7 @@ const phoneIco = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="curren
 <html lang="en-CA">
 <head>
   <meta charset="utf-8" />
+  <Fragment set:html={gadsHead} />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{title}</title>
   <meta name="description" content={description} />

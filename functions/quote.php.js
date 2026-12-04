@@ -4,6 +4,7 @@
 // Secrets (Pages > Settings > Variables, encrypted): GRAPH_TENANT_ID, GRAPH_CLIENT_ID, GRAPH_CLIENT_SECRET.
 // Graph app: dedicated 'West Ontario Paving Website Form' (Mail.Send application permission only; Exchange ApplicationAccessPolicy limits it to office@).
 import { tollFree } from '../src/data/site.js';
+import { gadsHead, gadsQuoteConversion } from '../src/data/gads.js';
 
 const TO = ['office@westontariopaving.com', 'gaetano@westontariopaving.com', 'savpaveit@gmail.com'];
 const SENDER = 'office@westontariopaving.com';
@@ -24,9 +25,9 @@ function limited(ip) {
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
-function page(msg, ok) {
+function page(msg, ok, converted = false) {
   const title = ok ? 'Thanks, we got your request' : 'Something went wrong';
-  const html = `<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=robots content=noindex><title>${title} | West Ontario Paving</title>`
+  const html = `<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=robots content=noindex><title>${title} | West Ontario Paving</title>${gadsHead}${converted ? gadsQuoteConversion : ''}`
     + `<style>body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#f5f3ef;color:#231F20;margin:0;display:grid;place-items:center;min-height:100vh;padding:24px}main{max-width:560px}h1{font-size:2rem;margin:0 0 .5em}a.b{display:inline-block;margin-top:1.2em;background:#C8161D;color:#fff;padding:.9em 1.4em;border-radius:999px;text-decoration:none;font-weight:600}</style></head>`
     + `<body><main><img src='/logo.svg' alt='West Ontario Paving' width=180><h1>${title}</h1><p>${esc(msg)}</p><p>Prefer to talk? Call <a href='tel:${tollFree.tel}'>${tollFree.num}</a>.</p><a class=b href='/'>Back to the home page</a></main></body></html>`;
   return new Response(html, {
@@ -131,6 +132,6 @@ export async function onRequest({ request, env }) {
   const ok = await sendMail(env, message);
   console.log(`WOP quote form: ok=${ok ? 1 : 0} ip=${ip}`);
   return ok
-    ? page(`Thanks, ${name}. Your request is with our office and we will get back to you within one business day.`, true)
+    ? page(`Thanks, ${name}. Your request is with our office and we will get back to you within one business day.`, true, true)
     : page(`Your request could not be sent. Please call us at ${tollFree.num} or email ${OFFICE_EMAIL}.`, false);
 }
